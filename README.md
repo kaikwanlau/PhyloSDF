@@ -2,7 +2,7 @@
 
 **Phylogenetically-regularized neural generation of 3D skull morphology via residual flow matching**
 
-Kaikwan Lau and Gary P. T. Choi · [arXiv preprint](https://arxiv.org/abs/2604.25371), 2026.
+Kaikwan Lau and Gary P. T. Choi · [*Pattern Recognition*](https://doi.org/10.1016/j.patcog.2026.115484), article 115484 (2026) · [arXiv preprint](https://arxiv.org/abs/2604.25371).
 
 [![PhyloSDF overview: bird skull scans, phylogenetically guided shape codes, residual flow, and generated skulls](docs/assets/phylosdf-demo.gif)](docs/assets/PhyloSDF_15s.mp4)
 
